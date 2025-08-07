@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+@theme {
+  --font-rubik: "Rubik", sans-serif;
+}
+:root {
+  --color-primary: #9800cb;
+  --color-background: #0d1117;
+  --color-box: #161b22;
+  --color-subtle: #8b949e;
+  --color-success: #22c55e;
+  --color-danger: #ef4444;
+}
+
+/* Puedes crear más temas si quieres */
+.light {
+  --color-background: #f9f9f9;
+  --color-box: #ffffff;
+  --color-subtle: #444;
+  --color-primary: #6c00ff;
+}
+
+
+/* Clases personalizadas para usar con Tailwind */
+.bg-theme-background {
+  background-color: var(--color-background);
+}
+
+.bg-theme-box {
+  background-color: var(--color-box);
+}
+
+.text-theme-primary {
+  color: var(--color-primary);
+}
+
+.bg-theme-primary {
+  background-color: var(--color-primary);
+}
+
+.text-theme-subtle {
+  color: var(--color-subtle);
+}
+
+.border-theme-primary {
+  border-color: var(--color-primary);
+}
+.text-theme-success {
+  color: var(--color-success);
+}
+
+.text-theme-danger {
+  color: var(--color-danger);
+}
